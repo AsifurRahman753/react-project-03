@@ -1,0 +1,32 @@
+/* .swiper-button-prev:after,
+.swiper-button-next:after {
+  @apply px-4 py-2 ring-1 ring-primary hover:text-white hover:bg-primary rounded-full bg-white text-black text-lg;
+} */
+
+.swiper-button-prev,
+.swiper-button-next {
+  color: black;
+  padding: 4px 16px;
+  border: 1px solid #e58411;
+  background-color: white;
+  font-size: large;
+  border-radius: 50%;
+}
+
+.swiper-button-prev:hover,
+.swiper-button-next:hover {
+  background-color: #e58411;
+  color: white;
+}
+
+.swiper-pagination-bullet-active {
+    background-color: #e58411;
+}
+
+.dark .swiper-pagination-bullet {
+  background-color: white;
+}
+
+.dark .swiper-pagination-bullet-active {
+  background-color: #e58411;
+}
